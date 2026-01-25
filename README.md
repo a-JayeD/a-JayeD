@@ -6,9 +6,9 @@
 
 *Turning ideas into elegant solutions, one commit at a time*
 
-[![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Follow&style=social)](https://github.com/YOUR_USERNAME)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@YOUR_MEDIUM_USERNAME)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/YOUR_CF_USERNAME)
+[![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Follow&style=social)](https://github.com/a-JayeD)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@aliarmanjayed1245)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/_iamjayed_)
 
 </div>
 
@@ -20,8 +20,8 @@ I'm a passionate Computer Science student at **United International University**
 
 - 🔭 Currently building **FamilyLink** - An innovative platform that revolutionizes family tree visualization by connecting multiple families through intelligent matching
 - 🌱 Constantly learning and exploring new technologies in web and mobile development
-- 📝 Sharing my insights and experiences on [Medium](https://medium.com/@YOUR_MEDIUM_USERNAME)
-- 💡 Sharpening my problem-solving skills on [Codeforces](https://codeforces.com/profile/YOUR_CF_USERNAME)
+- 📝 Sharing my insights and experiences on [Medium](https://medium.com/@aliarmanjayed1245)
+- 💡 Sharpening my problem-solving skills on [Codeforces](https://codeforces.com/profile/_iamjayed_)
 - 🎯 Open to exciting opportunities and collaborations
 - ⚡ Fun fact: I thrive on multitasking - coding, writing, and learning simultaneously!
 
@@ -79,11 +79,11 @@ An innovative family tree platform that goes beyond traditional genealogy by int
 
 <div align="center">
   
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&count_private=true)
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=a-JayeD&show_icons=true&theme=radical&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=radical&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=a-JayeD&layout=compact&theme=radical&hide_border=true)
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=radical&hide_border=true)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=a-JayeD&theme=radical&hide_border=true)
 
 </div>
 
@@ -93,7 +93,7 @@ An innovative family tree platform that goes beyond traditional genealogy by int
 
 <!-- BLOG-POST-LIST:START -->
 <!-- This section can be auto-updated using GitHub Actions -->
-- Check out my articles on [Medium](https://medium.com/@YOUR_MEDIUM_USERNAME)
+- Check out my articles on [Medium](https://medium.com/@aliarmanjayed1245)
 <!-- BLOG-POST-LIST:END -->
 
 ---
@@ -115,10 +115,10 @@ I'm always excited to connect with fellow developers, discuss ideas, or explore 
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@YOUR_MEDIUM_USERNAME)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:YOUR_EMAIL@example.com)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/YOUR_CF_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-arman-jayed-b2967637b/)
+[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aliarmanjayed1245)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliarmanjayed1245@gmail.com)
+[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/_iamjayed_)
 
 </div>
 
@@ -128,7 +128,7 @@ I'm always excited to connect with fellow developers, discuss ideas, or explore 
 
 ### 💭 *"Code is like humor. When you have to explain it, it's bad."* – Cory House
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=blueviolet&style=flat-square&label=Profile+Views)
+![Profile Views](https://komarev.com/ghpvc/?username=a-JayeD&color=blueviolet&style=flat-square&label=Profile+Views)
 
 **Thanks for stopping by! Let's build something amazing together! 🚀**
 
