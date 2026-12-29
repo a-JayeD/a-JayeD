@@ -24,8 +24,8 @@ FONT_URL = ("https://raw.githubusercontent.com/google/fonts/main/ofl/"
             "aneklatin/AnekLatin%5Bwdth,wght%5D.ttf")
 FONT = Path(tempfile.gettempdir()) / "AnekLatin.ttf"
 
-BRICK, RICE, MARIGOLD = "#9E3523", "#FBF2E2", "#F2A833"
-GREEN, INDIGO, CLAY, INK = "#0F5145", "#222C4E", "#E9B49B", "#2A1713"
+BLUE, RICE, MARIGOLD = "#1B4B85", "#FBF2E2", "#F2A833"
+GREEN, INDIGO, SAGE, INK = "#0F5145", "#222C4E", "#BCD9CE", "#17202B"
 
 
 # ---------- text ----------
@@ -128,15 +128,15 @@ def alpona(cx, cy, scale=1.0):
 
 def hero():
     t = "Ali Arman Jayed, full-stack developer"
-    body = (f'<rect width="1200" height="560" fill="{BRICK}"/>' + alpona(955, 280, .95)
+    body = (f'<rect width="1200" height="560" fill="{BLUE}"/>' + alpona(955, 280, .95)
             + text("Ali Arman", 64, 206, 116, RICE, 800, 100)
             + text("Jayed", 64, 312, 116, RICE, 800, 100)
             + text("Full-stack developer building", 68, 396, 33, RICE)
             + text("software for small businesses", 68, 438, 33, RICE)
             + text("United International University, Dhaka", 68, 502, 27, MARIGOLD, 600))
     svg("hero", 1200, 560, t, body, radius=20)
-    body = (f'<rect width="720" height="940" fill="{BRICK}"/>' + alpona(450, 250, 1.05)
-            + f'<rect y="560" width="720" height="380" fill="{BRICK}"/>'
+    body = (f'<rect width="720" height="940" fill="{BLUE}"/>' + alpona(450, 250, 1.05)
+            + f'<rect y="560" width="720" height="380" fill="{BLUE}"/>'
             + text("Ali Arman", 44, 672, 122, RICE, 800, 100)
             + text("Jayed", 44, 780, 122, RICE, 800, 100)
             + text("Full-stack developer building", 46, 850, 39, RICE)
@@ -180,17 +180,17 @@ def restaurant():
         zig = " ".join(f"l-13,{12 if i % 2 == 0 else -12}" for i in range(12))
         mark = (f'<path d="M104,170 l14,15 l28,-32" fill="none" stroke="{GREEN}" stroke-width="9" '
                 'stroke-linecap="round" stroke-linejoin="round"/>' if done else
-                f'<circle cx="122" cy="169" r="13" fill="{BRICK}"/>')
+                f'<circle cx="122" cy="169" r="13" fill="{BLUE}"/>')
         items = "".join(f'<path d="M22,{58 + i * 27} h{w}" stroke="{INK}" stroke-width="8" stroke-linecap="round"/>'
                         for i, w in enumerate(rows))
         return (f'<g transform="translate({x} 56)"><path fill="{RICE}" d="M0,0 H156 V214 {zig} Z"/>'
-                f'<path d="M22,30 h54" stroke="{BRICK}" stroke-width="12" stroke-linecap="round"/>{items}{mark}</g>')
+                f'<path d="M22,30 h54" stroke="{BLUE}" stroke-width="12" stroke-linecap="round"/>{items}{mark}</g>')
     kinds = [([96, 70, 104], 1), ([80, 108], 0), ([108, 88, 60], 1), ([64, 98, 82], 0), ([100, 74], 1)]
     row = "".join(ticket(i * 190, *kinds[i % 5]) for i in range(10))
     scene = (f'<g class="rail">{row}</g><rect y="44" width="820" height="26" fill="{INK}"/>')
     css = "@keyframes rail{to{transform:translateX(-950px)}}.rail{animation:rail 38s linear infinite}"
     card("restaurant", "Restaurant OS", ["Waiter orders, a kitchen board, billing", "and QR menus, in Bangla and English."],
-         "React, TypeScript, Supabase, PWA", MARIGOLD, INK, "#7A2414", scene, css)
+         "React, TypeScript, Supabase, PWA", MARIGOLD, INK, "#17375E", scene, css)
 
 
 def rothing():
@@ -232,7 +232,7 @@ def mathartist():
         return "M" + " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
     grid = "".join(f'<path d="M{x},0 V340"/>' for x in range(50, 820, 60)) + \
            "".join(f'<path d="M0,{y} H820"/>' for y in range(56, 340, 60))
-    scene = (f'<g stroke="#B4503B" stroke-width="2">{grid}</g>'
+    scene = (f'<g stroke="#33639E" stroke-width="2">{grid}</g>'
              f'<g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">')
     for i, (x, n, d, c) in enumerate([(170, 5, 1, RICE), (410, 7, 3, MARIGOLD), (650, 4, 1, RICE)]):
         scene += (f'<path class="rose" pathLength="1" style="animation-delay:{i * .7}s" stroke="{c}" '
@@ -241,13 +241,13 @@ def mathartist():
     css = """.rose{stroke-dasharray:1 1;animation:rose 12s ease-in-out infinite}
 @keyframes rose{0%{stroke-dashoffset:1}45%,85%{stroke-dashoffset:0}to{stroke-dashoffset:-1}}"""
     card("mathartist", "MathArtist", ["The class 9\u201310 maths book retold as", "stories, labs and games, in Bangla."],
-         "React, TypeScript, KaTeX", BRICK, RICE, MARIGOLD, scene, css)
+         "React, TypeScript, KaTeX", BLUE, RICE, MARIGOLD, scene, css)
 
 
 def inaya():
     scene = ""
-    for i, (x, r, c, beads) in enumerate([(130, 84, BRICK, 20), (272, 100, GREEN, 0), (420, 88, "#C9791A", 24),
-                                          (562, 104, INDIGO, 0), (704, 82, BRICK, 16)]):
+    for i, (x, r, c, beads) in enumerate([(130, 84, BLUE, 20), (272, 100, GREEN, 0), (420, 88, "#D9921F", 24),
+                                          (562, 104, INDIGO, 0), (704, 82, BLUE, 16)]):
         y = 292 - r
         deco = around(beads, f'<circle cy="{-r + 11}" r="5" fill="{RICE}"/>') if beads else \
             f'<circle r="{r - 11}" fill="none" stroke="{MARIGOLD}" stroke-width="6" stroke-dasharray="14 12"/>'
@@ -257,7 +257,7 @@ def inaya():
     css = """.roll{animation:roll 6s ease-in-out infinite alternate}
 @keyframes roll{from{transform:translateX(-14px) rotate(-9deg)}to{transform:translateX(14px) rotate(9deg)}}"""
     card("inaya", "INAYA", ["The back office for a handmade goods", "shop: stock, orders, payments, offers."],
-         "React, TypeScript, Supabase", CLAY, INK, "#7A2414", scene, css)
+         "React, TypeScript, Supabase", SAGE, INK, "#17375E", scene, css)
 
 
 def mpower():
@@ -286,7 +286,7 @@ def projectmate():
     def person(c):
         return f'<circle cy="-20" r="19" fill="{c}"/><path fill="{c}" d="M-32,38 C-32,8 -18,4 0,4 C18,4 32,8 32,38Z"/>'
     scene = f'<rect x="170" y="86" width="480" height="172" rx="86" fill="none" stroke="{INK}" stroke-width="5" stroke-dasharray="14 14"/>'
-    who = [(250, BRICK, 0, 0), (357, GREEN, -270, -60), (463, INDIGO, 90, 210), (570, "#C9791A", 260, -60)]
+    who = [(250, BLUE, 0, 0), (357, GREEN, -270, -60), (463, INDIGO, 90, 210), (570, "#D9921F", 260, -60)]
     css = ""
     for i, (x, c, dx, dy) in enumerate(who):
         scene += f'<g transform="translate({x} 168)"><g class="m{i}">{person(c)}</g></g>'
@@ -296,7 +296,7 @@ def projectmate():
                     f"{{transform:translate({dx}px,{dy}px);opacity:0}}{a + 11}%,90%{{transform:none;opacity:1}}"
                     f"97%,to{{transform:none;opacity:0}}}}")
     card("projectmate", "ProjectMate", ["Helps university students find a course", "project group, or fill the one they have."],
-         "Node.js, Express, PostgreSQL", RICE, INK, BRICK, scene, css)
+         "Node.js, Express, PostgreSQL", RICE, INK, BLUE, scene, css)
 
 
 def familylink():
@@ -333,7 +333,7 @@ def border():
     strip = "".join(f'<g transform="translate({i * 120} 0)"><g fill="none" stroke="{RICE}" stroke-width="4" '
                     f'stroke-linecap="round">{unit}</g>{dots}</g>' for i in range(12))
     svg("border", 1200, 112, "Alpona border",
-        f'<rect width="1200" height="112" fill="{BRICK}"/><g class="run">{strip}</g>'
+        f'<rect width="1200" height="112" fill="{BLUE}"/><g class="run">{strip}</g>'
         f'<path d="M0,98 H1200" stroke="{RICE}" stroke-width="4"/>',
         ".run{animation:run 14s linear infinite}@keyframes run{to{transform:translateX(-120px)}}", radius=20)
 
@@ -343,6 +343,6 @@ if __name__ == "__main__":
     for build in (hero, ovi, restaurant, rothing, mathartist, inaya, mpower, projectmate, familylink, border):
         build()
     contact("linkedin", "LinkedIn", INDIGO, RICE)
-    contact("email", "Email", BRICK, RICE)
+    contact("email", "Email", BLUE, RICE)
     contact("medium", "Medium", MARIGOLD, INK)
     contact("codeforces", "Codeforces", GREEN, RICE)
