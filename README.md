@@ -1,135 +1,43 @@
-# Hi there, I'm Ali Arman Jayed 👋
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/hero-mobile.svg">
+  <img src="assets/hero.svg" width="100%" alt="Ali Arman Jayed. Full-stack developer building software for small businesses. United International University, Dhaka.">
+</picture>
 
-<div align="center">
-  
-### 🎓 Computer Science Student | 💻 Full-Stack Developer | 🚀 Problem Solver
+I'm a computer science student at **United International University**. I build complete web apps, from the database rules to the screen someone taps at a busy counter. Much of my recent work is for businesses in Bangladesh: a car dealership, restaurants, a craft shop and a training centre.
 
-*Turning ideas into elegant solutions, one commit at a time*
+**I'm looking for a full-time role, an internship or a project to join.** The quickest way to reach me is [email](mailto:aliarmanjayed1245@gmail.com).
 
-[![GitHub followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Follow&style=social)](https://github.com/a-JayeD)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white)](https://medium.com/@aliarmanjayed1245)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=flat&logo=codeforces&logoColor=white)](https://codeforces.com/profile/_iamjayed_)
+## Projects
 
-</div>
+<p align="center">
+  <a href="https://github.com/a-JayeD/OVI-trading"><img src="assets/project-ovi.svg" width="410" alt="OVI Drive: runs a car dealership end to end, from import paperwork to delivery. Next.js, TypeScript, Supabase."></a>
+  <a href="https://github.com/a-JayeD/SaaS-restaurant"><img src="assets/project-restaurant.svg" width="410" alt="Restaurant OS: waiter orders, a kitchen board, billing and QR menus, in Bangla and English. React, TypeScript, Supabase, PWA."></a>
+  <a href="https://github.com/a-JayeD/rothing"><img src="assets/project-rothing.svg" width="410" alt="RoThing: a 3D map of Bangladesh that pins every video to the place it was filmed. Next.js, MapLibre, Supabase."></a>
+  <a href="https://github.com/a-JayeD/mathartist"><img src="assets/project-mathartist.svg" width="410" alt="MathArtist: the class 9–10 maths book retold as stories, labs and games, in Bangla. React, TypeScript, KaTeX."></a>
+  <a href="https://github.com/a-JayeD/Inaya-admin"><img src="assets/project-inaya.svg" width="410" alt="INAYA: the back office for a handmade goods shop, covering stock, orders, payments and offers. React, TypeScript, Supabase."></a>
+  <a href="https://github.com/a-JayeD/mpower-website"><img src="assets/project-mpower.svg" width="410" alt="M.Power Engineering: website and admin system for an electrical engineering training centre. React, TypeScript, Cloudflare, Supabase."></a>
+  <a href="https://github.com/a-JayeD/GroupMate"><img src="assets/project-projectmate.svg" width="410" alt="ProjectMate: helps university students find a course project group, or fill the one they have. Node.js, Express, PostgreSQL."></a>
+  <a href="https://github.com/a-JayeD/FamilyLink"><img src="assets/project-familylink.svg" width="410" alt="FamilyLink: private family trees that spot when two families share a relative. Next.js, Prisma, PostgreSQL."></a>
+</p>
 
----
+## What I work with
 
-## 🌟 About Me
+| | |
+|:--|:--|
+| **Languages** | TypeScript, JavaScript, Python, C, C++, SQL |
+| **Interface** | React, Next.js, React Native, Tailwind CSS, Vite |
+| **Server and data** | Node.js, Express, PostgreSQL, Supabase, Prisma |
+| **Testing and hosting** | Vitest, Playwright, Cloudflare Pages, Render, Vercel |
 
-I'm a passionate Computer Science student at **United International University**, diving deep into the world of software development. My journey is fueled by curiosity and a drive to create meaningful solutions that make a difference.
+## Get in touch
 
-- 🔭 Currently building **FamilyLink** - An innovative platform that revolutionizes family tree visualization by connecting multiple families through intelligent matching
-- 🌱 Constantly learning and exploring new technologies in web and mobile development
-- 📝 Sharing my insights and experiences on [Medium](https://medium.com/@aliarmanjayed1245)
-- 💡 Sharpening my problem-solving skills on [Codeforces](https://codeforces.com/profile/_iamjayed_)
-- 🎯 Open to exciting opportunities and collaborations
-- ⚡ Fun fact: I thrive on multitasking - coding, writing, and learning simultaneously!
+I write about what I learn on Medium and practise problem solving on Codeforces.
 
----
+<p align="center">
+  <a href="mailto:aliarmanjayed1245@gmail.com"><img src="assets/contact-email.svg" width="150" alt="Email"></a>
+  <a href="https://www.linkedin.com/in/ali-arman-jayed-b2967637b/"><img src="assets/contact-linkedin.svg" width="150" alt="LinkedIn"></a>
+  <a href="https://medium.com/@aliarmanjayed1245"><img src="assets/contact-medium.svg" width="150" alt="Medium"></a>
+  <a href="https://codeforces.com/profile/_iamjayed_"><img src="assets/contact-codeforces.svg" width="150" alt="Codeforces"></a>
+</p>
 
-## 💼 What I'm Looking For
-
-I'm actively seeking opportunities to contribute my skills and passion to a dynamic team. Whether it's a full-time role, internship, or exciting project collaboration, I'm eager to bring my technical expertise and problem-solving mindset to make an impact.
-
----
-
-## 🛠️ Tech Stack
-
-<div align="center">
-
-### Languages
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-
-### Tools & Platforms
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Featured Project
-
-### 🌳 FamilyLink
-> *Connecting families, preserving legacies*
-
-An innovative family tree platform that goes beyond traditional genealogy by intelligently connecting multiple families through relationship matching. FamilyLink transforms how we visualize and understand our family networks.
-
-**Key Features:**
-- Interactive and dynamic family tree visualization
-- Multi-family connection through intelligent matching algorithms
-- User-friendly interface for easy navigation and exploration
-- Scalable architecture built with modern web technologies
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-  
-![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=a-JayeD&show_icons=true&theme=radical&hide_border=true&count_private=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=a-JayeD&layout=compact&theme=radical&hide_border=true)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=a-JayeD&theme=radical&hide_border=true)
-
-</div>
-
----
-
-## 📝 Latest Blog Posts
-
-<!-- BLOG-POST-LIST:START -->
-<!-- This section can be auto-updated using GitHub Actions -->
-- Check out my articles on [Medium](https://medium.com/@aliarmanjayed1245)
-<!-- BLOG-POST-LIST:END -->
-
----
-
-## 🎯 Current Goals
-
-- 🔨 Complete FamilyLink and launch beta version
-- 📚 Master advanced React patterns and mobile development
-- 🏆 Improve competitive programming ranking on Codeforces
-- ✍️ Publish consistent technical articles on Medium
-- 🤝 Contribute to meaningful open-source projects
-- 💼 Land an exciting role where I can grow and make an impact
-
----
-
-## 🤝 Let's Connect!
-
-I'm always excited to connect with fellow developers, discuss ideas, or explore collaboration opportunities!
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ali-arman-jayed-b2967637b/)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@aliarmanjayed1245)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aliarmanjayed1245@gmail.com)
-[![Codeforces](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white)](https://codeforces.com/profile/_iamjayed_)
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 *"Code is like humor. When you have to explain it, it's bad."* – Cory House
-
-![Profile Views](https://komarev.com/ghpvc/?username=a-JayeD&color=blueviolet&style=flat-square&label=Profile+Views)
-
-**Thanks for stopping by! Let's build something amazing together! 🚀**
-
-</div>
+<img src="assets/border.svg" width="100%" alt="">
